@@ -1,2 +1,2 @@
 # PowerBi_Dashboard_Project
-Sales Dashboard using Power Bi
+Sales Dashboard using Power BI
